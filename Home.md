@@ -4,7 +4,7 @@ The main propose of the wiki is to guide the users for the 2D masonry typology 
 * [Calculating geometrical indexes](https://wiki.epfl.ch/2d-masonry-pattern-generation/geometrical-index)
 * [Generating mesh from picture](wiki.epfl.ch/2d-masonry-pattern-generation/picture-to-mesh)
 
-This wiki illustrates this publication: Zhang, Shenghan, Martin Hofmann, and Katrin Beyer. "A 2D typology generator for historical masonry elements." Construction and Building Materials 184 (2018): 440-453.
+This wiki illustrates this publication: [Zhang, Shenghan, Martin Hofmann, and Katrin Beyer. "A 2D typology generator for historical masonry elements." Construction and Building Materials 184 (2018): 440-453.](https://www.sciencedirect.com/science/article/abs/pii/S0950061818314776)
 
 The source code can be downloaded here on Github or [c4science](https://c4science.ch/diffusion/5485/repository/). 
 
