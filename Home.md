@@ -6,8 +6,8 @@ The main propose of the wiki is to guide the users for the 2D masonry typology 
 
 This wiki illustrates this publication: Zhang, Shenghan, Martin Hofmann, and Katrin Beyer. "A 2D typology generator for historical masonry elements." Construction and Building Materials 184 (2018): 440-453.
 
-The source code can be downloaded on Github or c4science. 
+The source code can be downloaded here on Github or [c4science](https://c4science.ch/diffusion/5485/repository/). 
 
-The masonry generator is developed by the Earthquake Engineering & Structural Dynamics Laboratory. Please contact Prof. Katrin Beyer (katrin.beyer@epfl.ch) for further information. 
+The masonry generator is developed by the [Earthquake Engineering & Structural Dynamics Laboratory](https://www.epfl.ch/labs/eesd/). Please contact Prof. Katrin Beyer (katrin.beyer@epfl.ch) for further information. 
 
 
