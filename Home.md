@@ -10,4 +10,4 @@ The source code can be downloaded here on Github or [c4science](https://c4scienc
 
 The masonry generator is developed by the [Earthquake Engineering & Structural Dynamics Laboratory](https://www.epfl.ch/labs/eesd/). Please contact Prof. Katrin Beyer (katrin.beyer@epfl.ch) for further information. 
 
-
+![](https://avatars.githubusercontent.com/u/48204483?s=60&v=4)
